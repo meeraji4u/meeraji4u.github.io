@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balaji — IT Manager & Enterprise Systems Architect</title>
+  <meta name="description" content="GitHub Portfolio of Balaji — IT Manager, Healthcare Systems Architect & Full-Stack Builder behind EastCoast HRMS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>balaji<span class="muted">.dev</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#systems">Systems</a>
+        <a href="#eastcoast-hrms">EastCoast HRMS</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#skills">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">☾</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="https://github.com/meeraji4u" target="_blank" rel="noreferrer">GitHub Profile ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow">IT Manager · Enterprise Systems &amp; HRMS Builder · Pondicherry, India</div>
+        <h1>Building mission-critical healthcare &amp; workforce systems from zero to production.</h1>
+        <p class="lead">
+          I lead IT operations and full-stack software engineering at <strong>East Coast Hospitals</strong> — designing,
+          shipping, and operating an in-house <strong>2,400+ employee HRMS</strong>, biometric hardware integrations,
+          automated Indian statutory payroll pipelines, and cross-platform mobile apps.
+        </p>
+        <div class="hero-cta">
+          <a href="#eastcoast-hrms" class="btn btn-primary">Explore EastCoast HRMS</a>
+          <a href="#architecture" class="btn btn-outline">System Architecture</a>
+          <a href="eastcoast-hrms-case-study/README.md" class="btn btn-ghost">Case Study Markdown →</a>
+        </div>
+        <div class="stats-strip" role="list" aria-label="Key production metrics">
+          <div class="stat" role="listitem">
+            <strong>2,464+</strong>
+            <span>Staff Records Synced Live</span>
+          </div>
+          <div class="stat" role="listitem">
+            <strong>61+</strong>
+            <span>Hospital Shift Patterns</span>
+          </div>
+          <div class="stat" role="listitem">
+            <strong>5 Roles</strong>
+            <span>Granular RBAC &amp; Audit</span>
+          </div>
+          <div class="stat" role="listitem">
+            <strong>Web + App</strong>
+            <span>React, FastAPI &amp; Expo</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Developer summary card">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+          <span class="terminal-title">profile.json</span>
+        </div>
+        <pre class="code-block"><code>{
+  "name": "Balaji",
+  "role": "IT Manager &amp; Systems Builder",
+  "organization": "East Coast Hospitals Ltd",
+  "location": "Puducherry, India",
+  "focus": [
+    "Enterprise HRMS Engineering",
+    "eSSL Biometric &amp; MS SQL Sync",
+    "Indian Statutory Payroll &amp; KYC",
+    "Dockerized Full-Stack Delivery"
+  ],
+  "flagship": [
+    "EastCoast HRMS (Web &amp; API)",
+    "EastCoast HRMS Mobile (Android/iOS)"
+  ]
+}</code></pre>
+      </aside>
+    </section>
+
+    <!-- Highlighted Systems -->
+    <section id="systems" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Featured Engineering</div>
+          <h2>Core Production Systems</h2>
+        </div>
+        <div class="filter-pills" role="group" aria-label="Filter projects by layer">
+          <button class="pill active" data-filter="all">All Systems</button>
+          <button class="pill" data-filter="fullstack">Full-Stack Web</button>
+          <button class="pill" data-filter="mobile">Mobile App</button>
+          <button class="pill" data-filter="infra">Infra &amp; Automation</button>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card" data-category="fullstack">
+          <div class="card-tag">Flagship Platform · FastAPI + React + PostgreSQL</div>
+          <h3>EastCoast HRMS Portal</h3>
+          <p>
+            End-to-end hospital HR platform built from scratch: live biometric attendance ingestion, 26th–25th shift
+            rosters, leave workflows, KPI dashboards, moderated helpdesk, HOD recruitment approvals, and 2,400+ employee
+            lifecycle records.
+          </p>
+          <ul class="chip-list">
+            <li>FastAPI</li><li>PostgreSQL 16</li><li>Redis 7</li><li>React</li><li>ReportLab PDF</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="fullstack">
+          <div class="card-tag">Payroll &amp; Governance · Compliance Engine</div>
+          <h3>Indian Statutory Payroll &amp; Bank Verification</h3>
+          <p>
+            Configurable earnings split (60% Basic / 20% HRA / 20% Other Allowance), EPF &amp; ESIC calculations,
+            HR-confirmed Professional Tax, EPFO ECR &amp; Bank Advice exports, RBI/NPCI IFSC + name match verification, and
+            Management-authenticated salary sign-off.
+          </p>
+          <ul class="chip-list">
+            <li>EPFO ECR</li><li>ESIC</li><li>IFSC / Penny-Drop</li><li>Verhoeff Aadhaar</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="mobile">
+          <div class="card-tag">Cross-Platform · React Native + Expo SDK 57</div>
+          <h3>EastCoast HRMS Mobile Companion</h3>
+          <p>
+            Android &amp; iOS employee self-service app featuring biometric login lock, secure JWT token storage, live
+            attendance &amp; payslip access, leave requests, and voice-enabled AI HR assistance packaged as a production AAB.
+          </p>
+          <ul class="chip-list">
+            <li>React Native 0.86</li><li>Expo 57</li><li>Zustand</li><li>Biometric Auth</li>
+          </ul>
+        </article>
+
+        <article class="card" data-category="infra">
+          <div class="card-tag">Biometric Integration &amp; DevOps</div>
+          <h3>eSSL MS SQL Bridge &amp; Containerized Deployment</h3>
+          <p>
+            Dual-database architecture bridging legacy eSSL biometric MS SQL hardware logs into modern PostgreSQL services
+            via pyodbc, orchestrated with multi-container Docker Compose, Nginx reverse proxy, and Jenkins pipelines.
+          </p>
+          <ul class="chip-list">
+            <li>Docker Compose</li><li>MS SQL / pyodbc</li><li>Nginx</li><li>Jenkins CI</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EastCoast HRMS Interactive Showcase -->
+    <section id="eastcoast-hrms" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Live Interface Gallery</div>
+          <h2>Inside EastCoast HRMS</h2>
+          <p class="section-sub">Captured from verified runs (sensitive staff data omitted). Click any screen to inspect full resolution.</p>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="shot-card" data-caption="HR Operations Dashboard — Live headcount, attendance trend charts, hospital 26th–25th cycle selector &amp; helpdesk alert integration.">
+          <img src="assets/hrms-dashboard.png" alt="EastCoast HRMS Dashboard" loading="lazy" />
+          <figcaption>
+            <strong>HR Operations Dashboard</strong>
+            <span>Live cycle KPIs, attendance trends &amp; moderated query alerts</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="26th–25th Duty Roster &amp; Management Policy — Bulk shift painting, keyboard shortcuts, OT eligibility &amp; in-roster Policy Exemption controls.">
+          <img src="assets/hrms-duty-roster.png" alt="Duty Roster with Management Policy button" loading="lazy" />
+          <figcaption>
+            <strong>Duty Roster &amp; Policy Exclusions</strong>
+            <span>26th–25th hospital cycle matrix with Role &amp; Staff exempt toggles</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="Attendance Log with Management Policy Exemption — Preserves real biometric IN/OUT timestamps while waiving late/single-punch penalties for excluded roles.">
+          <img src="assets/hrms-attendance-exempt.png" alt="Attendance Management showing Policy Exempt status" loading="lazy" />
+          <figcaption>
+            <strong>Biometric Attendance Engine</strong>
+            <span>Night-shift stitching, grace rules &amp; transparent Policy Exempt badges</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="Management-Level, Role &amp; Shift Policy Exclusions — Configurable hierarchy roles, waived rules, flexible shifts &amp; individual staff overrides.">
+          <img src="assets/hrms-policy-exclusions.png" alt="Settings Section 5 Management Policy Exclusions" loading="lazy" />
+          <figcaption>
+            <strong>Hierarchical Policy Engine</strong>
+            <span>Role, shift &amp; executive-level grace/roster/payroll overrides</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="Payroll Formula Settings — 60/20/20 earnings split, nearest-rupee PF, Gross-based ESIC &amp; HR-confirmed Professional Tax workflow.">
+          <img src="assets/hrms-payroll-formula.png" alt="Payroll Formula Settings modal" loading="lazy" />
+          <figcaption>
+            <strong>Statutory Payroll Formula</strong>
+            <span>Configurable CTC split, PF/ESIC rules &amp; Management sign-off</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="IT-Admin Role Mapping &amp; Permission Matrix — Strict IT Admin RBAC, HOD multi-department scoping, role delegations &amp; audit logs.">
+          <img src="assets/hrms-role-mapping.png" alt="Advanced Role Management &amp; HOD Oversight" loading="lazy" />
+          <figcaption>
+            <strong>RBAC &amp; HOD Oversight</strong>
+            <span>IT-Admin Role Mapping across 2,464 staff &amp; audit trail</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Architecture Diagram & Highlights -->
+    <section id="architecture" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">System Design</div>
+          <h2>Architecture &amp; Key Engineering Decisions</h2>
+        </div>
+      </div>
+
+      <div class="arch-grid">
+        <div class="arch-panel">
+          <h3>Multi-Container Hybrid Architecture</h3>
+          <pre class="ascii-arch"><code>┌──────────────────────────────────────────────────────────┐
+│  Web Browser (React SPA)   │   Mobile App (Expo / RN)    │
+└──────────────┬─────────────┴──────────────┬──────────────┘
+               │ HTTPS / Nginx :8091        │ REST + JWT
+               ▼                            ▼
+┌──────────────────────────────────────────────────────────┐
+│              FastAPI Core API (Python 3.11)              │
+│  Auth/OTP · RBAC · Policy Engine · Payroll · Helpdesk    │
+└────────┬────────────────────┬───────────────────┬────────┘
+         │                    │                   │
+         ▼                    ▼                   ▼
+┌─────────────────┐  ┌─────────────────┐  ┌────────────────┐
+│ PostgreSQL 16   │  │ Redis 7 Cache   │  │ eSSL MS SQL    │
+│ Users, Payroll, │  │ Sessions &amp; Rate │  │ Biometric Logs │
+│ Policies, Audit │  │ Limiting        │  │ &amp; Shift Master │
+└─────────────────┘  └─────────────────┘  └────────────────┘</code></pre>
+        </div>
+
+        <div class="arch-panel">
+          <h3>Engineering Problems Solved</h3>
+          <ul class="feature-bullets">
+            <li><strong>Hospital 26th–25th Payroll Cycles:</strong> Modeled cross-month shift rosters, night-shift midnight boundary pairing, and real-time late grace tracking.</li>
+            <li><strong>Separation of Duties (RBAC):</strong> Isolated IT Admin permission/role governance from HR Admin payroll execution and Management final report authentication.</li>
+            <li><strong>Zero-Dummy-Data Production Discipline:</strong> Verified IFSC/account-holder name matching, Verhoeff Aadhaar validation, and transaction-safe SQL savepoints.</li>
+            <li><strong>Flexible Executive Exceptions:</strong> Decoupled biometric punch logging from penalty deduction so Management roles preserve audit trails without false late debits.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Capabilities</div>
+          <h2>Technical Stack &amp; Infrastructure</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-box">
+          <h4>Backend &amp; Data</h4>
+          <p>Python 3.11, FastAPI, SQLAlchemy, Pydantic, PostgreSQL 16, Redis 7, MS SQL Server (`pyodbc`), ReportLab PDF, OpenPyXL</p>
+        </div>
+        <div class="stack-box">
+          <h4>Frontend &amp; Mobile</h4>
+          <p>React, JavaScript (ES6+), React Native 0.86, Expo SDK 57, Zustand, Axios, Custom Responsive UI Design Systems</p>
+        </div>
+        <div class="stack-box">
+          <h4>DevOps &amp; Enterprise IT</h4>
+          <p>Docker Compose, Nginx, Jenkins CI/CD, Linux Server Admin, Biometric Hardware Integration, SMTP / WhatsApp / FinTech APIs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <div>
+          <div class="eyebrow">Get In Touch</div>
+          <h2>Open to enterprise systems collaboration &amp; engineering discussions.</h2>
+          <p>Replace the placeholder links below with your GitHub handle, email, and LinkedIn profile before publishing.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://github.com/meeraji4u" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a class="btn btn-outline" href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <button id="copyEmailBtn" class="btn btn-outline" type="button" data-email="your.email@example.com">Copy Email</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="yearNow"></span> Balaji · Built for GitHub Pages</span>
+    <span class="muted">IT Manager &amp; Systems Builder · East Coast Hospitals</span>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close preview">×</button>
+    <img id="lightboxImg" src="" alt="Expanded system screenshot" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
