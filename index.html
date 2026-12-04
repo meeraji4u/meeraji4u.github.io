@@ -18,7 +18,7 @@
         <span>balaji<span class="muted">.dev</span></span>
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#systems">Systems</a>
+        <a href="#systems">Projects</a>
         <a href="#eastcoast-hrms">EastCoast HRMS</a>
         <a href="#architecture">Architecture</a>
         <a href="#skills">Stack</a>
@@ -37,34 +37,34 @@
     <!-- Hero -->
     <section class="hero container">
       <div class="hero-copy">
-        <div class="eyebrow">IT Manager · Enterprise Systems &amp; HRMS Builder · Pondicherry, India</div>
-        <h1>Building mission-critical healthcare &amp; workforce systems from zero to production.</h1>
+        <div class="eyebrow">IT Manager · Enterprise Systems, PACS &amp; DevOps · Pondicherry, India</div>
+        <h1>Building mission-critical healthcare, PACS &amp; DevOps systems from zero to production.</h1>
         <p class="lead">
           I lead IT operations and full-stack software engineering at <strong>East Coast Hospitals</strong> — designing,
-          shipping, and operating an in-house <strong>2,400+ employee HRMS</strong>, biometric hardware integrations,
-          automated Indian statutory payroll pipelines, and cross-platform mobile apps.
+          shipping, and operating an in-house <strong>2,400+ employee HRMS</strong>, containerized <strong>DCM4CHEE + OHIF PACS</strong>
+          imaging stacks, <strong>Ansible</strong> server automation, and <strong>Docker / Jenkins / GitHub Actions</strong> CI/CD pipelines.
         </p>
         <div class="hero-cta">
-          <a href="#eastcoast-hrms" class="btn btn-primary">Explore EastCoast HRMS</a>
-          <a href="#architecture" class="btn btn-outline">System Architecture</a>
+          <a href="#systems" class="btn btn-primary">Explore All Projects</a>
+          <a href="#eastcoast-hrms" class="btn btn-outline">EastCoast HRMS Gallery</a>
           <a href="eastcoast-hrms-case-study/README.md" class="btn btn-ghost">Case Study Markdown →</a>
         </div>
         <div class="stats-strip" role="list" aria-label="Key production metrics">
           <div class="stat" role="listitem">
             <strong>2,464+</strong>
-            <span>Staff Records Synced Live</span>
+            <span>Staff Synced in HRMS</span>
           </div>
           <div class="stat" role="listitem">
-            <strong>61+</strong>
-            <span>Hospital Shift Patterns</span>
+            <strong>6+ Repos</strong>
+            <span>Public Engineering Builds</span>
           </div>
           <div class="stat" role="listitem">
-            <strong>5 Roles</strong>
-            <span>Granular RBAC &amp; Audit</span>
+            <strong>PACS + IT</strong>
+            <span>DCM4CHEE, OHIF &amp; Ansible</span>
           </div>
           <div class="stat" role="listitem">
-            <strong>Web + App</strong>
-            <span>React, FastAPI &amp; Expo</span>
+            <strong>CI/CD</strong>
+            <span>Docker, Jenkins &amp; Actions</span>
           </div>
         </div>
       </div>
@@ -75,88 +75,174 @@
           <span class="terminal-title">profile.json</span>
         </div>
         <pre class="code-block"><code>{
-  "name": "Balaji",
-  "role": "IT Manager &amp; Systems Builder",
+  "name": "Balaji Kamalanathan",
+  "github": "github.com/meeraji4u",
+  "role": "IT Manager &amp; Systems / DevOps Builder",
   "organization": "East Coast Hospitals Ltd",
   "location": "Puducherry, India",
   "focus": [
-    "Enterprise HRMS Engineering",
-    "eSSL Biometric &amp; MS SQL Sync",
-    "Indian Statutory Payroll &amp; KYC",
-    "Dockerized Full-Stack Delivery"
+    "Enterprise HRMS &amp; Statutory Payroll",
+    "Medical PACS (DCM4CHEE + OHIF v3)",
+    "Ansible &amp; Linux Server Automation",
+    "Docker, Jenkins &amp; GitHub Actions CI/CD"
   ],
-  "flagship": [
-    "EastCoast HRMS (Web &amp; API)",
-    "EastCoast HRMS Mobile (Android/iOS)"
+  "repositories": [
+    "eastcoast-hrms",
+    "pacs-deploy-kit",
+    "infra-ansible",
+    "devops-ci-cd-project",
+    "devops-my-app"
   ]
 }</code></pre>
       </aside>
     </section>
 
-    <!-- Highlighted Systems -->
+    <!-- Highlighted Systems & GitHub Repositories -->
     <section id="systems" class="section container">
       <div class="section-head">
         <div>
-          <div class="eyebrow">Featured Engineering</div>
-          <h2>Core Production Systems</h2>
+          <div class="eyebrow">GitHub &amp; Production Portfolio</div>
+          <h2>Featured Systems &amp; Repositories</h2>
+          <p class="section-sub">Curated active engineering projects across Full-Stack HRMS, Medical Imaging Infrastructure, Ansible Automation, and CI/CD Pipelines.</p>
         </div>
-        <div class="filter-pills" role="group" aria-label="Filter projects by layer">
-          <button class="pill active" data-filter="all">All Systems</button>
-          <button class="pill" data-filter="fullstack">Full-Stack Web</button>
+        <div class="filter-pills" role="group" aria-label="Filter projects by category">
+          <button class="pill active" data-filter="all">All Projects</button>
+          <button class="pill" data-filter="fullstack">Full-Stack &amp; HRMS</button>
           <button class="pill" data-filter="mobile">Mobile App</button>
-          <button class="pill" data-filter="infra">Infra &amp; Automation</button>
+          <button class="pill" data-filter="infra">PACS &amp; Infra</button>
+          <button class="pill" data-filter="cicd">CI/CD Pipelines</button>
         </div>
       </div>
 
       <div class="cards-grid">
         <article class="card" data-category="fullstack">
-          <div class="card-tag">Flagship Platform · FastAPI + React + PostgreSQL</div>
+          <div class="card-tag">Flagship Platform · GitHub Repo: eastcoast-hrms</div>
           <h3>EastCoast HRMS Portal</h3>
           <p>
-            End-to-end hospital HR platform built from scratch: live biometric attendance ingestion, 26th–25th shift
-            rosters, leave workflows, KPI dashboards, moderated helpdesk, HOD recruitment approvals, and 2,400+ employee
-            lifecycle records.
+            Custom-built hospital HR &amp; Attendance platform replacing fragmented spreadsheets: live eSSL MS SQL biometric
+            punch sync, 26th–25th shift rosters, management policy exclusions, KPI dashboards, email-OTP onboarding,
+            moderated helpdesk, and HOD recruitment approvals.
           </p>
           <ul class="chip-list">
-            <li>FastAPI</li><li>PostgreSQL 16</li><li>Redis 7</li><li>React</li><li>ReportLab PDF</li>
+            <li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>Nginx</li><li>eSSL MS SQL</li><li>Docker</li>
           </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/eastcoast-hrms" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            <a class="repo-link" href="eastcoast-hrms-case-study/README.md">Case Study →</a>
+          </div>
         </article>
 
         <article class="card" data-category="fullstack">
-          <div class="card-tag">Payroll &amp; Governance · Compliance Engine</div>
-          <h3>Indian Statutory Payroll &amp; Bank Verification</h3>
+          <div class="card-tag">Payroll &amp; Governance · EastCoast HRMS Module</div>
+          <h3>Indian Statutory Payroll &amp; KYC Engine</h3>
           <p>
-            Configurable earnings split (60% Basic / 20% HRA / 20% Other Allowance), EPF &amp; ESIC calculations,
-            HR-confirmed Professional Tax, EPFO ECR &amp; Bank Advice exports, RBI/NPCI IFSC + name match verification, and
-            Management-authenticated salary sign-off.
+            Automated 60/20/20 CTC breakdown, EPF (12%) &amp; ESIC calculations, explicit HR-confirmed Professional Tax,
+            EPFO ECR &amp; Bank Transfer exports, RBI/NPCI IFSC + name-match bank verification, Verhoeff Aadhaar validation,
+            and Management-authenticated monthly sign-off.
           </p>
           <ul class="chip-list">
-            <li>EPFO ECR</li><li>ESIC</li><li>IFSC / Penny-Drop</li><li>Verhoeff Aadhaar</li>
+            <li>EPFO ECR</li><li>ESIC</li><li>IFSC / Penny-Drop</li><li>Verhoeff Aadhaar</li><li>ReportLab PDF</li>
           </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/eastcoast-hrms" target="_blank" rel="noreferrer">View HRMS Repo ↗</a>
+            <a class="repo-link" href="#eastcoast-hrms">See Screenshots ↓</a>
+          </div>
         </article>
 
         <article class="card" data-category="mobile">
           <div class="card-tag">Cross-Platform · React Native + Expo SDK 57</div>
           <h3>EastCoast HRMS Mobile Companion</h3>
           <p>
-            Android &amp; iOS employee self-service app featuring biometric login lock, secure JWT token storage, live
-            attendance &amp; payslip access, leave requests, and voice-enabled AI HR assistance packaged as a production AAB.
+            Android &amp; iOS employee self-service app featuring device biometric login lock, SecureStore JWT persistence,
+            live biometric attendance &amp; payslip access, leave requests, and Expo Speech voice assistance packaged as a
+            production AAB.
           </p>
           <ul class="chip-list">
-            <li>React Native 0.86</li><li>Expo 57</li><li>Zustand</li><li>Biometric Auth</li>
+            <li>React Native 0.86</li><li>Expo 57</li><li>Zustand</li><li>Axios</li><li>Biometric Auth</li>
           </ul>
+          <div class="card-footer">
+            <span class="repo-badge">In-House Hospital Production App</span>
+          </div>
         </article>
 
         <article class="card" data-category="infra">
-          <div class="card-tag">Biometric Integration &amp; DevOps</div>
-          <h3>eSSL MS SQL Bridge &amp; Containerized Deployment</h3>
+          <div class="card-tag">Healthcare Imaging · GitHub Repo: pacs-deploy-kit</div>
+          <h3>PACS Deploy Kit (DCM4CHEE + OHIF v3)</h3>
           <p>
-            Dual-database architecture bridging legacy eSSL biometric MS SQL hardware logs into modern PostgreSQL services
-            via pyodbc, orchestrated with multi-container Docker Compose, Nginx reverse proxy, and Jenkins pipelines.
+            Portable, environment-driven Docker Compose stack for deploying a full medical imaging PACS server on any
+            Linux host — pairing DCM4CHEE DICOM/HL7 archive, PostgreSQL 17, OpenLDAP authentication, and the OHIF v3
+            web DICOM viewer.
           </p>
           <ul class="chip-list">
-            <li>Docker Compose</li><li>MS SQL / pyodbc</li><li>Nginx</li><li>Jenkins CI</li>
+            <li>dcm4chee-arc-psql 5.34</li><li>PostgreSQL 17.4</li><li>OpenLDAP</li><li>OHIF v3 Viewer</li><li>Docker Compose</li>
           </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/pacs-deploy-kit" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="infra">
+          <div class="card-tag">Infrastructure as Code · GitHub Repo: infra-ansible</div>
+          <h3>Hospital Infrastructure Ansible Playbooks</h3>
+          <p>
+            Automated multi-role Ansible playbooks (<code>site.yml</code>, <code>pacs-only.yml</code>,
+            <code>monitoring-only.yml</code>) using Jinja2 templates to provision Ubuntu 20.04+ and Rocky Linux 9 hosts,
+            roll out hospital PACS nodes, and configure server monitoring over SSH.
+          </p>
+          <ul class="chip-list">
+            <li>Ansible 2.9+</li><li>Jinja2</li><li>Ubuntu / Rocky Linux</li><li>PACS Rollout</li><li>Monitoring</li>
+          </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/infra-ansible" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="cicd">
+          <div class="card-tag">DevSecOps Pipeline · GitHub Repo: devops-ci-cd-project</div>
+          <h3>Flask App with GitHub Actions &amp; Trivy Scan</h3>
+          <p>
+            Containerized Python 3.11 / Flask web service backed by an automated GitHub Actions CI/CD workflow running
+            automated container build validation, live <code>/health</code> checks, and Trivy container vulnerability
+            scanning before shipping images.
+          </p>
+          <ul class="chip-list">
+            <li>Python 3.11</li><li>Flask</li><li>Docker</li><li>GitHub Actions</li><li>Trivy Security</li>
+          </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/devops-ci-cd-project" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="cicd">
+          <div class="card-tag">Self-Hosted CI/CD · GitHub Repo: devops-my-app</div>
+          <h3>Jenkins Declarative Delivery Pipeline</h3>
+          <p>
+            Dockerized Flask application wired to a self-managed Jenkins server via declarative <code>Jenkinsfile</code>
+            stages — building containers, running endpoint smoke tests, performing safe zero-clash container swaps, and
+            verifying post-deploy health.
+          </p>
+          <ul class="chip-list">
+            <li>Python / Flask</li><li>Dockerfile</li><li>Jenkinsfile</li><li>GitHub Actions</li><li>Health Checks</li>
+          </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/devops-my-app" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="cicd">
+          <div class="card-tag">CI/CD Pipeline Reference · GitHub Repo: node-todo-cicd (Fork)</div>
+          <h3>Node.js Docker Compose &amp; Jenkins Todo Service</h3>
+          <p>
+            Forked Node.js &amp; EJS web application configured with a multi-container <code>docker-compose.yaml</code>,
+            <code>Dockerfile</code>, automated test runner, and <code>Jenkinsfile</code> to benchmark Node CI/CD build
+            and container orchestration flows.
+          </p>
+          <ul class="chip-list">
+            <li>Node.js</li><li>EJS</li><li>Docker Compose</li><li>Jenkins</li>
+          </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="https://github.com/meeraji4u/node-todo-cicd" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          </div>
         </article>
       </div>
     </section>
@@ -276,15 +362,15 @@
       <div class="stack-grid">
         <div class="stack-box">
           <h4>Backend &amp; Data</h4>
-          <p>Python 3.11, FastAPI, SQLAlchemy, Pydantic, PostgreSQL 16, Redis 7, MS SQL Server (`pyodbc`), ReportLab PDF, OpenPyXL</p>
+          <p>Python 3.11, FastAPI, Flask, SQLAlchemy, Pydantic, PostgreSQL 16/17, Redis 7, MS SQL Server (<code>pyodbc</code>), ReportLab PDF, OpenPyXL</p>
         </div>
         <div class="stack-box">
           <h4>Frontend &amp; Mobile</h4>
           <p>React, JavaScript (ES6+), React Native 0.86, Expo SDK 57, Zustand, Axios, Custom Responsive UI Design Systems</p>
         </div>
         <div class="stack-box">
-          <h4>DevOps &amp; Enterprise IT</h4>
-          <p>Docker Compose, Nginx, Jenkins CI/CD, Linux Server Admin, Biometric Hardware Integration, SMTP / WhatsApp / FinTech APIs</p>
+          <h4>DevOps, PACS &amp; Infrastructure</h4>
+          <p>Docker Compose, Ansible (Ubuntu / Rocky Linux), DCM4CHEE + OHIF v3 PACS, Jenkins CI/CD, GitHub Actions, Trivy, Nginx, eSSL Biometrics</p>
         </div>
       </div>
     </section>

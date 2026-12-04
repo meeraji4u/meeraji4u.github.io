@@ -280,6 +280,8 @@ h1 {
   gap: 20px;
 }
 .card {
+  display: flex;
+  flex-direction: column;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -315,6 +317,33 @@ h1 {
   background: var(--surface-alt);
   color: var(--text);
   border: 1px solid var(--border);
+}
+
+.card-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.repo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--brand);
+  text-decoration: none;
+}
+.repo-link:hover { text-decoration: underline; }
+
+.repo-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--muted);
 }
 
 /* Screenshot Gallery */
