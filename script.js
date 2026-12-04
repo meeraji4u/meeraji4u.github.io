@@ -65,7 +65,7 @@
   const copyBtn = document.getElementById('copyEmailBtn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
-      const email = copyBtn.dataset.email || 'your.email@example.com';
+      const email = copyBtn.dataset.email || 'meeraji4u@icloud.com';
       try {
         await navigator.clipboard.writeText(email);
         const orig = copyBtn.textContent;
