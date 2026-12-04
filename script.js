@@ -27,7 +27,8 @@
       btn.classList.add('active');
       const filter = btn.dataset.filter;
       cards.forEach((card) => {
-        card.hidden = filter !== 'all' && card.dataset.category !== filter;
+        const cats = (card.dataset.category || '').split(/\s+/);
+        card.hidden = filter !== 'all' && !cats.includes(filter);
       });
     });
   });

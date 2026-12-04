@@ -245,16 +245,50 @@
             <a class="repo-link" href="https://github.com/meeraji4u/node-todo-cicd" target="_blank" rel="noreferrer">View on GitHub ↗</a>
           </div>
         </article>
+
+        <article class="card" data-category="fullstack infra">
+          <div class="card-tag">HIMS–PACS Integration · PACS v2.0 + OHIF v3</div>
+          <h3>PACS Result View Portal (HIMS Deep-Link)</h3>
+          <p>
+            Clinical radiology lookup portal bridging HIMS patient worklists with DCM4CHEE PACS: filters by
+            <code>Reg No (MRN)</code>, <code>Accession No</code>, Date, and Modality (<code>CT</code>, <code>DX</code>,
+            <code>US</code>) to deep-link Doctors and Radiologists straight into the <strong>OHIF v3</strong> DICOM
+            viewer and PDF reports.
+          </p>
+          <ul class="chip-list">
+            <li>DCM4CHEE</li><li>OHIF v3 Viewer</li><li>DICOM / MRN Sync</li><li>PDF Reports</li><li>Role Auth</li>
+          </ul>
+          <div class="card-footer">
+            <a class="repo-link" href="#eastcoast-hrms">See Sanitized UI ↓</a>
+            <a class="repo-link" href="https://github.com/meeraji4u/pacs-deploy-kit" target="_blank" rel="noreferrer">PACS Stack Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="infra">
+          <div class="card-tag">20+ Containers · Monitoring, SIEM &amp; Security</div>
+          <h3>Hospital Observability, SIEM &amp; Firewall Stack</h3>
+          <p>
+            Production hospital observability and security infrastructure running across a 20+ container Portainer host
+            and enterprise perimeter appliances — combining real-time telemetry, log aggregation, threat detection, and
+            automated disaster-recovery backups.
+          </p>
+          <ul class="chip-list">
+            <li>Portainer</li><li>Prometheus &amp; Grafana</li><li>Loki &amp; Zabbix</li><li>Wazuh SIEM</li><li>FortiGate &amp; Sophos</li>
+          </ul>
+          <div class="card-footer">
+            <span class="repo-badge">99.95% Uptime · Production Ops</span>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- EastCoast HRMS Interactive Showcase -->
+    <!-- EastCoast HRMS & PACS Showcase -->
     <section id="eastcoast-hrms" class="section container">
       <div class="section-head">
         <div>
           <div class="eyebrow">Live Interface Gallery</div>
-          <h2>Inside EastCoast HRMS</h2>
-          <p class="section-sub">Captured from verified runs (sensitive staff data omitted). Click any screen to inspect full resolution.</p>
+          <h2>Inside EastCoast HRMS &amp; PACS Result View</h2>
+          <p class="section-sub">Captured from production interfaces with all sensitive staff details and patient PHI anonymized. Click any screen to inspect full resolution.</p>
         </div>
       </div>
 
@@ -306,6 +340,30 @@
             <span>IT-Admin Role Mapping across 2,464 staff &amp; audit trail</span>
           </figcaption>
         </figure>
+
+        <figure class="shot-card" data-caption="PACS v2.0 Clinical Portal — Role-based authentication portal (Doctor, Radiologist, Admin) with session controls linking hospital staff to medical imaging.">
+          <img src="assets/pacs-login-portal.png" alt="PACS v2.0 Clinical Sign-In Portal" loading="lazy" />
+          <figcaption>
+            <strong>PACS Clinical Portal (v2.0)</strong>
+            <span>Role-scoped Doctor, Radiologist &amp; Admin diagnostic login</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="PACS Result View (Anonymized Demo Data) — HIMS-to-PACS lookup filtering by Reg No (MRN), Accession No, Date &amp; Modality with 1-click Image View and Report actions.">
+          <img src="assets/pacs-result-view.png" alt="PACS Result View worklist with anonymized patient data" loading="lazy" />
+          <figcaption>
+            <strong>PACS Result View (HIMS Bridge)</strong>
+            <span>MRN / Accession study search with OHIF &amp; PDF Report actions (anonymized)</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot-card" data-caption="OHIF v3 DICOM Image Viewer (Sample Study) — Browser-based diagnostic CT/DX/US viewer launched directly from PACS Result View via Study/Accession deep-link.">
+          <img src="assets/pacs-ohif-viewer.png" alt="OHIF v3 DICOM Viewer showing anonymized CT study" loading="lazy" />
+          <figcaption>
+            <strong>OHIF v3 DICOM Viewer</strong>
+            <span>Deep-linked diagnostic imaging viewer from HIMS / Result View</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -346,6 +404,7 @@
             <li><strong>Separation of Duties (RBAC):</strong> Isolated IT Admin permission/role governance from HR Admin payroll execution and Management final report authentication.</li>
             <li><strong>Zero-Dummy-Data Production Discipline:</strong> Verified IFSC/account-holder name matching, Verhoeff Aadhaar validation, and transaction-safe SQL savepoints.</li>
             <li><strong>Flexible Executive Exceptions:</strong> Decoupled biometric punch logging from penalty deduction so Management roles preserve audit trails without false late debits.</li>
+            <li><strong>HIMS–PACS Deep-Link Bridge:</strong> Indexed DCM4CHEE studies by HIMS Reg No (MRN), Accession No, and Modality so Doctors and Radiologists open OHIF v3 imaging or radiology reports in one click.</li>
           </ul>
         </div>
       </div>
